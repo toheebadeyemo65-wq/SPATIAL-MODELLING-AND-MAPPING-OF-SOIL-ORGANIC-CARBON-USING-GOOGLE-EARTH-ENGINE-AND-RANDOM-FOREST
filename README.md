@@ -1,4 +1,3 @@
-<img width="3179" height="2245" alt="Oyo Random Forest" src="https://github.com/user-attachments/assets/b451f724-1041-4d71-ab12-141901c61b2a" />
 # SPATIAL MODELLING AND MAPPING OF SOIL ORGANIC CARBON USING GOOGLE EARTH ENGINE AND RANDOM FOREST
 
 **Author:** Adeyemo Toheeb Omotoyosi  
