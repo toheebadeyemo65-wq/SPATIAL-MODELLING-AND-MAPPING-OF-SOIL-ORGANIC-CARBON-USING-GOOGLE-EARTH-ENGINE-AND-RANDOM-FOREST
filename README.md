@@ -44,8 +44,6 @@ Additional environmental covariates used in the SOC modelling workflow included 
 
 **Data platform:** Google Earth Engine.
 
-*The exact source, product name, temporal coverage and spatial resolution of each input dataset should be documented when available.*
-
 ---
 
 ## 3. SOFTWARE AND MODELLING TOOLS
